@@ -1,12 +1,12 @@
 # IPC 377 workshop 
 
-Date:
+Date: 31-10-2018, Wednesday and 01-11-2018, Thursday
+
+Location: Durgadahalli, Tumkur
 
 Participants: 
 
-organizers:
-
-Location: Durgadahalli, Tumkur
+Organizers: 
 
 Volunteers:
 

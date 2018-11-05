@@ -11,15 +11,15 @@ Location: Durgadahalli, Tumkur
 Volunteers:
 
 
-## Introduction
+## About
 
-
+<Some background and About>
 
 ***
 
-## Themes
+## Activities
 
-
+<Sub-events of the workshop>
 
 ***
 
